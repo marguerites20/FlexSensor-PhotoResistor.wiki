@@ -1,85 +1,36 @@
-# FlexSensor-PhotoResistor
+# Project Overview
 
 This project interfaces both a Flex Sensor and a Photoresistor on the Arduino Uno, using C programming. Both Arduino IDE and C code are included for the interfaces.
 
----
-
 ## Flex Sensor
 
-### Introduction
-Flex sensors are flexible devices capable of changing resistance in response to bending. Typically composed of a conductive ink layer on a flexible substrate, these sensors exhibit increased resistance as they bend.
-
-### Components
-- Flex Sensor
-- LED
-- Wires
-- Arduino Uno R3
-- Resistors
-
-### Datasheet
-- [Flex Sensor Datasheet](https://www.sparkfun.com/datasheets/Sensors/Flex/flex22.pdf)  
-
-![Flex Sensor](https://github.com/marguerites20/FlexSensor-PhotoResistor/assets/93600413/810422f2-584c-49a0-aa4f-f394cb02c3e5)
-
-- Flat Resistance: 25 kΩ
-- Max Bend Resistance: 125 kΩ
-- Price: $10.80/unit
-
-![Flex Sensor Image](https://github.com/marguerites20/FlexSensor-PhotoResistor/assets/93600413/68bdbe76-3e5a-489e-87c5-1f6c567287f9)
-
-### Potential Applications
-- Prosthetics
-- Robotics
-- VR equipment
-
-### Interface Diagram
-![Flex Sensor Interface Diagram](https://github.com/marguerites20/FlexSensor-PhotoResistor/assets/93600413/831caffc-bcc0-4ec1-bcfd-e73711961660)
-
-#### DEMO
-[Flex Sensor Demo](https://youtube.com/shorts/1NMFAQ1FsDk)  
-This demo showcases the LED decreasing in brightness in response to increasing degrees of bend of the flex sensor.
-
-### Why Macros Were Not Used
-In the `FlexSensor.c` code, macros from the `IO_Macros.h` file were not utilized for interfacing the Flex Sensor due to compatibility issues or conflicts with existing code or macros. Direct register manipulation and bit masking were instead employed to configure pin directions and read analog values. While macros can enhance code readability, in this instance, relying on direct register manipulation provided better compatibility with the existing codebase and avoided potential conflicts.
-
----
+- **Description:** Flex sensors are flexible devices capable of changing resistance in response to bending. Typically composed of a conductive ink layer on a flexible substrate, these sensors exhibit increased resistance as they bend.
+- **Datasheet:** [Flex Sensor Datasheet](https://www.sparkfun.com/datasheets/Sensors/Flex/flex22.pdf)  
+- **Components:**
+  - Flex Sensor
+  - LED
+  - Wires
+  - Arduino Uno R3
+  - Resistors
 
 ## Photoresistor
 
-### Introduction
-Photoresistors, or light-dependent resistors (LDRs), exhibit changes in resistance based on light intensity. Composed of a semiconductive material, these resistors become more conductive when exposed to light and less conductive in darkness.
+- **Description:** Photoresistors, or light-dependent resistors (LDRs), exhibit changes in resistance based on light intensity. Composed of a semiconductive material, these resistors become more conductive when exposed to light and less conductive in darkness.
+- **Datasheet:** [Photoresistor Datasheet](https://cdn.sparkfun.com/datasheets/Sensors/LightImaging/SEN-09088.pdf)  
+- **Components:**
+  - Photoresistor
+  - LED
+  - Wires
+  - Arduino Uno R3
+  - Resistors
 
-### Components
-- Photoresistor
-- LED
-- Wires
-- Arduino Uno R3
-- Resistors
+## Applications
 
-### Datasheet
-- [Photoresistor Datasheet](https://cdn.sparkfun.com/datasheets/Sensors/LightImaging/SEN-09088.pdf)  
+The integration of Flex Sensors and Photoresistors with the Arduino Uno opens up numerous possibilities in various fields, including healthcare, robotics, environmental monitoring, and consumer electronics. These sensors can be utilized for precise control, feedback mechanisms, and automation in diverse scenarios.
 
-![Photoresistor](https://github.com/marguerites20/FlexSensor-PhotoResistor/assets/93600413/7463fe23-b0e6-4b47-b8d1-0c6859656632)
+## Future Directions
 
-- Light Resistance: 8-20 kΩ
-- Dark Resistance: 1 MΩ
-- Price: $1.10/unit
-
-![Photoresistor Image](https://github.com/marguerites20/FlexSensor-PhotoResistor/assets/93600413/a537ebcd-1bd4-4c1e-a473-658043cf4d55)
-
-### Potential Applications
-- Solar Panels
-- Street Lights
-- Smartphone screens
-
-### Interface Diagram
-![Photoresistor Interface Diagram](https://github.com/marguerites20/FlexSensor-PhotoResistor/assets/93600413/59f05fc5-91e5-464a-afca-02a69c76bfc6)
-
-#### DEMO
-[Photoresistor Demo](https://www.youtube.com/shorts/9hsHc4YJ9Aw)  
-This demo illustrates the LED turning off when the photocell detects very little or no light, and the LED turning on when the photocell senses ambient light.
-
----
+Future developments may include refining the code for enhanced sensor data processing, exploring additional sensors and peripherals for expanded functionality, and developing specific applications leveraging the sensor data for various use cases. Additionally, optimization of power consumption and implementation of wireless communication protocols could further extend the capabilities of the system.
 
 ## Installation Instructions with AVR Toolchain
 
