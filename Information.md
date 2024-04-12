@@ -45,7 +45,7 @@ Photoresistor Interface Diagram:
 
 A demo of the Flex Sensor can be viewed [[HERE]](https://www.youtube.com/shorts/1NMFAQ1FsDk)
 
-A demo of the Photoresistor can be viewed [HERE]
+A demo of the Photoresistor can be viewed [[HERE]](https://youtube.com/shorts/9hsHc4YJ9Aw)
 
 ***
 
