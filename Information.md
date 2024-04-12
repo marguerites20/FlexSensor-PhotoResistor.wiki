@@ -13,6 +13,8 @@ This project interfaces both a Flex Sensor and a Photoresistor on the Arduino Un
   - Arduino Uno R3
   - Resistors
 
+![Flex Sensor](https://github.com/marguerites20/FlexSensor-PhotoResistor/assets/93600413/810422f2-584c-49a0-aa4f-f394cb02c3e5)
+
 ## Photoresistor
 
 - **Description:** Photoresistors, or light-dependent resistors (LDRs), exhibit changes in resistance based on light intensity. Composed of a semiconductive material, these resistors become more conductive when exposed to light and less conductive in darkness.
@@ -23,6 +25,8 @@ This project interfaces both a Flex Sensor and a Photoresistor on the Arduino Un
   - Wires
   - Arduino Uno R3
   - Resistors
+
+![Photoresistor](https://github.com/marguerites20/FlexSensor-PhotoResistor/assets/93600413/7463fe23-b0e6-4b47-b8d1-0c6859656632)
 
 ## Applications
 
