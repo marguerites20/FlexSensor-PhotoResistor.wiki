@@ -54,32 +54,3 @@ To compile and upload the programs to your AVR microcontroller, you'll need to s
      avrdude -v
      avr-objcopy -V
      ```
-
-### Compilation Process
-
-Follow these steps to compile and upload the programs to your AVR microcontroller:
-
-1. **Navigate to Source Code Directory:**
-   - Change the directory in your command prompt to where you have downloaded the source code files.
-
-2. **Identify COM Port:**
-   - Check the COM port on which your Arduino is programmed. Make a note of this port number.
-
-3. **Compile Source Code:**
-   - Type the following command to compile the source code:
-     ```
-     c:\avr-gcc-11.1.0\bin\avr-gcc.exe -Os -DF_CPU=16000000UL -mmcu=atmega328p -c -o photocell.o photocell.c
-     ```
-
-4. **Link Object Files:**
-   - Type the following command to link the object files:
-     ```
-     c:\avr-gcc-11.1.0\bin\avr-gcc.exe -mmcu=atmega328p photocell.o -o photocell
-     ```
-
-5. **Create HEX File:**
-   - Type the following command to create the HEX file:
-     ```
-     c:\avr-gcc-11.1.0\bin\avr-objcopy.exe -O ihex -R .eeprom photocell photocell.hex
-     ```
-
