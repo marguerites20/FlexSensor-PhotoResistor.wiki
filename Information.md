@@ -44,8 +44,10 @@ Photoresistor Interface Diagram:
 **Demo:**
 
 A demo of the Flex Sensor can be viewed [[HERE]](https://www.youtube.com/shorts/1NMFAQ1FsDk)
+This demo shows the LED decreasing in brightness corresponding to increasing degrees of bend of the flex sensor. 
 
 A demo of the Photoresistor can be viewed [[HERE]](https://youtube.com/shorts/9hsHc4YJ9Aw)
+This demo shows the LED turning off when the photocell detects very little or no light. The LED is on when the photocell turns on when ambient light is detected.
 
 ***
 
